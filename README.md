@@ -1,16 +1,14 @@
-## Hi there 👋
+### Hi, I'm Mustafa Güman
 
-<!--
-**mustafagmn/mustafagmn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Development student at Cappadocia University focused on building cross-platform mobile applications and modern web solutions.
 
-Here are some ideas to get you started:
+#### Tech Stack
+- **Mobile:** Flutter, Dart
+- **Web:** HTML5, CSS3, JavaScript (ES6+), React
+- **Backend & Languages:** Python, C# (.NET), Java, SQL, Firebase
+- **Tools & Testing:** Git, GitHub, REST-Assured, VS Code, Android Studio
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### Links
+- Portfolio: [gumandigital.com.tr](https://gumandigital.com.tr)
+- LinkedIn: [linkedin.com/in/mustafaguman](https://www.linkedin.com/in/mustafaguman)
+- Contact: mustafagmn29@gmail.com
